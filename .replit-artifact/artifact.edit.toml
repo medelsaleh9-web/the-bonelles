@@ -1,0 +1,9 @@
+kind = "web"
+previewPath = "/"
+title = "The Boneless Bot"
+version = "1.0.0"
+
+[[services]]
+localPort = 8080
+name = "Bot Dashboard"
+paths = ["/"]
